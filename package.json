@@ -1,0 +1,10 @@
+{
+  "name": "acme-slugify",
+  "version": "0.1.0",
+  "description": "Tiny slug helper",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
